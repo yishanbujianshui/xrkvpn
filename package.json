@@ -1,0 +1,26 @@
+{
+  "name": "xrkvpn",
+  "version": "1.0.0",
+  "description": "X-ryVPN - 基于Cloudflare Workers的边缘计算隧道方案",
+  "main": "_worker.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler preview"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "vpn",
+    "vless",
+    "trojan",
+    "vmess",
+    "proxy",
+    "tunnel"
+  ],
+  "author": "X-ryVPN",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.114.17"
+  }
+}

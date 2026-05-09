@@ -1,0 +1,46 @@
+name = "xrkvpn"
+main = "_worker.js"
+compatibility_date = "2024-01-01"
+
+[vars]
+# 必填配置
+UUID = "请修改为您的UUID"
+ADMIN = "请修改为您的管理密码"
+# 订阅路径 (默认: sub)
+SUB_PATH = "sub"
+# 管理路径 (默认: admin)
+ADMIN_PATH = "admin"
+# 默认订阅格式: vless/trojan/vmess/clash/singbox/surge/quanx/shadowrocket/stash/nekoray
+DEFAULT_FORMAT = "vless"
+
+# 可选配置
+# 是否启用日志 (true/false)
+ENABLE_LOG = "false"
+# 是否启用ECH (true/false)
+ENABLE_ECH = "false"
+# 是否启用NAT64 (true/false)
+ENABLE_NAT64 = "false"
+# NAT64前缀 (默认)
+NAT64_PREFIX = "2602:fc59:b0:64::"
+# 代理IP (留空则直连)
+PROXYIP = ""
+# SOCKS5代理 (格式: socks5://host:port 或 socks5://user:pass@host:port)
+SOCKS5 = ""
+# 主域名 (逗号分隔)
+P_DOMAIN = ""
+# NAT64域名
+P_64_DOMAIN = ""
+
+# 地区IP列表 (逗号分隔)
+# US=美国 SG=新加坡 JP=日本 HK=香港 KR=韩国 DE=德国 SE=瑞典 NL=荷兰 FI=芬兰 GB=英国
+ENABLE_REGIONS = "US,SG,JP,HK"
+# 地区映射 (逗号分隔)
+REGION_MAP = "CN:HK,TW:HK,AU:SG,CA:US,FR:DE,IT:DE,ES:DE,CH:DE,AT:DE,BE:NL,DK:SE,NO:SE,IE:GB"
+
+# Telegram Bot配置 (可选)
+# TG_BOT_TOKEN = ""
+# TG_USER_ID = ""
+
+[[kv_namespaces]]
+binding = "XRKVPN_KV"
+id = ""
